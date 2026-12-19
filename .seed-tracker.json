@@ -39,8 +39,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides",
       "lastSolvedAt": "2026-12-19T03:08:41.819Z"
+    },
+    "Q0.28": {
+      "questionId": "Q0.28",
+      "title": "Maximum of Three Numbers using Ternary",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary",
+      "lastSolvedAt": "2026-12-19T03:08:47.738Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T03:08:41.820Z"
+  "lastSynced": "2026-12-19T03:08:47.738Z"
 }
