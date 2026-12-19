@@ -14,7 +14,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-19 | [Q0.56 - Sum of Factorials from 1 to N](./Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n) |
+| 2026-12-19 | [Q0.59 - Check Power of Two](./Problems/Level-1/General/Q0.59-check-power-of-two) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.59-check-power-of-two) |
 | 2026-12-19 | [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) |
 | 2026-12-19 | [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) |
 | 2026-12-19 | [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) |
@@ -35,7 +35,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.44 — Valid Triangle by Three Sides](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) `Easy` · java
 - [Q0.45 — Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) `Easy` · java
 - [Q0.48 — Simple Arithmetic Expression Evaluator](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) `Easy` · java
-- [Q0.56 — Sum of Factorials from 1 to N](./Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n) `Easy` · java
+- [Q0.59 — Check Power of Two](./Problems/Level-1/General/Q0.59-check-power-of-two) `Easy` · java
 
 </details>
 
